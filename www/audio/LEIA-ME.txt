@@ -1,0 +1,4 @@
+Coloque seus sons nesta pasta (www/audio), com estes nomes exatos:
+  musica.mp3  -> musica de fundo (toca em loop)
+  morte.mp3   -> som de quando sua cobra morre
+  comer.mp3   -> som de comer bolinha (opcional; se nao existir, usa um som automatico)

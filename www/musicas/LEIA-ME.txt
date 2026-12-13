@@ -1,0 +1,4 @@
+Coloque aqui suas musicas (mp3, mp4, m4a, ogg, wav).
+Qualquer nome funciona; elas tocam em ordem (01, 02, 03... ou A-Z)
+e, depois da ultima, volta pra primeira.
+Nao precisa reiniciar o servidor: so recarregar a pagina.

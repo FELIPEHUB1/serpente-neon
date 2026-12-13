@@ -1,0 +1,5 @@
+Coloque aqui os sons do jogo:
+  comer.mp3   -> som ao comer bolinha
+  morrer.mp3  -> som ao morrer
+(tambem aceita .ogg, .wav, .m4a)
+Se nao houver arquivo, o jogo usa um som automatico.

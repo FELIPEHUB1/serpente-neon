@@ -1,0 +1,7 @@
+{
+ "port": 3000,
+ "bots": 0,
+ "maxPlayers": 30,
+ "salt": "sn1:",
+ "adminHash": "18660851a0194a30b65e59846ec07febe5d0703867f1024a767296f518941348"
+}
